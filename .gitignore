@@ -1,0 +1,82 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+crash.log
+crash.*.log
+terraform.tfvars
+terraform.tfvars.json
+*.auto.tfvars
+*.auto.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# AWS
+.aws/
+aws-exports.js
+
+# Serverless specific
+.serverless/
+.serverless_plugins/
+
+# Lambda deployment packages
+*.zip
+function.zip
+deployment-package.zip
+lambda-deployment.zip
+
+# Python (Lambda functions)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# NodeJS (if any Lambda functions)
+node_modules/
+package-lock.json
+npm-debug.log*
+
+# Environment variables
+.env
+.env.*
+*.env
+
+# SAM
+.aws-sam/
+.sam/
+packaged-template.yaml
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Plan files
+*.tfplan
+plan.out
+
+# API Gateway
+api-gateway-*.json
