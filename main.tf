@@ -1,3 +1,17 @@
+# =============================================================================
+# AWS Serverless User Management System - Terraform Configuration
+# =============================================================================
+# This configuration deploys a complete serverless user management system:
+# - DynamoDB table for user data storage
+# - Lambda functions for CRUD operations
+# - API Gateway for RESTful API endpoints
+# - IAM roles and policies for secure access
+# - CloudWatch logs for monitoring and debugging
+# 
+# Architecture Pattern: Serverless Microservices
+# Last Updated: $(date +'%Y-%m-%d')
+# =============================================================================
+
 # Data sources
 data "aws_caller_identity" "current" {}
 
